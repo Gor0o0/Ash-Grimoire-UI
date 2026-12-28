@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" preserveAspectRatio="none">
+<defs><filter id="r"><feTurbulence type="fractalNoise" baseFrequency=".025 .12" numOctaves="3" seed="41" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="6" xChannelSelector="R" yChannelSelector="G"/></filter><linearGradient id="wash" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0b0c0b"/><stop offset=".45" stop-color="#101012"/><stop offset="1" stop-color="#090909"/></linearGradient></defs>
+<path d="M5 19 39 12 95 14 150 7 211 11 268 6 325 14 390 4 444 9 512 6 565 13 634 7 700 11 750 4 807 14 859 10 892 17 894 69 886 123 895 180 890 238 896 300 888 365 893 421 888 473 894 539 887 595 866 611 808 606 753 616 691 610 633 615 579 608 512 616 454 609 389 617 328 610 268 616 209 609 146 615 83 608 22 610 8 597 10 539 4 478 12 421 6 361 10 305 4 247 11 190 6 131 10 75Z" fill="url(#wash)" filter="url(#r)"/>
+<g fill="none" stroke="#42413b" stroke-width="1.7" opacity=".8" filter="url(#r)"><path d="M25 51l2-20 61-5 73 4 139-9 101 4 138-5 119 7 114-5 99 4 5 31M27 568l2 20 101 6 114-4 126 7 113-4 111 5 123-7 152 1 4-24"/></g>
+<g fill="#4d4a3e" opacity=".48"><path d="M21 21l31 2-17 4-11 13z M877 23l-31 2 17 4 11 13zM20 598l32-2-18-4-10-13zM880 598l-32-2 18-4 10-13z"/></g>
+</svg>
