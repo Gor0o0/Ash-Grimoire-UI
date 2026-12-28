@@ -19,3 +19,7 @@
 В Roblox Studio использовать GUI, ImageLabel/ImageButton и UIStroke/UILayout; SVG для загрузки в Roblox предварительно экспортировать в PNG. CSS и JS не являются Luau; взаимодействия и страницы книги нужно реализовать как Roblox GUI/3D UI. Вся разметка и исходные SVG здесь для переноса дизайна.
 
 The repository is a visual and interaction reference, not a playable Roblox experience. Open the HTML directly or use a local static server. All figures, transactions and party members are fictional.
+
+## Дополнительный ассет: шкала здоровья босса
+
+[assets/boss-bar/](./assets/boss-bar/) — утверждённая чёрная рамка с утолщёнными краями и отдельная серая подложка. PNG и SVG имеют общее полотно 2048 × 512; PNG прозрачны. Черная рамка расположена сверху; серый слой снизу, область здоровья обрезается по горизонтали. Скачивание всего репозитория через Code → Download ZIP включает и новые ассеты. Архив Ash-UI-0.8L-source.zip остаётся снимком первоначального демо.
